@@ -1,1 +1,3 @@
 .claude/
+secrets.py
+wifi_secrets.h
